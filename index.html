@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Mukesh Karthick Portfolio</title>
-<meta name="description" content="Mukesh Karthick, growth marketer specialising in performance marketing, conversion-focused websites and AI automation. Open to London roles.">
+<title>Mukesh Karthick · Growth Marketer (Performance, CRO, AI automation)</title>
+<meta name="description" content="Mukesh Karthick, growth marketer who builds. Performance marketing, conversion and AI-built tools: dashboards, booking flows and automations. Ex first marketing hire at a B2B AI startup. Open to London growth roles.">
 <meta property="og:title" content="Mukesh Karthick · Growth Marketer">
 <meta property="og:description" content="I turn attention into revenue. Performance marketing, conversion-focused websites and AI automation.">
 <meta property="og:type" content="website">
@@ -171,6 +171,18 @@ svg{display:block;width:100%;height:auto;max-width:100%}
 .vgrid .play{width:54px;height:54px}
 
 
+/* AI builds */
+.builds{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:44px}
+.build{background:var(--ink-2);border:1px solid var(--line);border-radius:14px;padding:22px 20px;display:flex;flex-direction:column;gap:12px;min-width:0;transition:border-color .25s}
+.build:hover{border-color:var(--signal)}
+.build.wide{grid-column:1/-1}
+.build h3{font:700 22px/1.15 var(--f-display);letter-spacing:-.02em;margin:0}
+.build p{margin:0;color:var(--paper);max-width:62ch}
+.build .out{color:var(--up);font-family:var(--f-mono);font-size:13px}
+.stack{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:6px}
+.stack span{font:12px var(--f-mono);color:var(--dust);border:1px solid var(--line);border-radius:999px;padding:4px 9px}
+@media (max-width:820px){.builds{grid-template-columns:minmax(0,1fr)}}
+
 /* sites marquee */
 #sites{padding-bottom:40px}
 .marquee{position:relative;overflow:hidden;margin:0 calc(-1 * clamp(16px,4vw,56px));padding-block:10px 90px;
@@ -262,6 +274,7 @@ footer{padding-block:28px;color:var(--dust);font-size:13px;display:flex;justify-
     <a class="brand" href="#top">Mukesh <b>Karthick</b></a>
     <ul>
       <li><a href="#work">Work</a></li>
+      <li><a href="#builds">AI builds</a></li>
       <li><a href="#contact">Contact</a></li>
       <li><a class="cv" href="cv/Mukesh_Karthick_CV.pdf" target="_blank" rel="noopener">Get my CV</a></li>
     </ul>
@@ -269,14 +282,14 @@ footer{padding-block:28px;color:var(--dust);font-size:13px;display:flex;justify-
 
   <header class="hero" id="top">
     <div class="glow" aria-hidden="true"></div>
-    <span class="status"><span class="dot"></span>Open to London roles</span>
+    <span class="status"><span class="dot"></span>Open to growth roles · London</span>
 
     <h1 aria-live="polite">
       <span class="fixed">I turn </span><span class="swap"><span class="word" id="from">attention</span></span><br>
       <em><span class="swap"><span class="word" id="to">into revenue.</span></span></em>
     </h1>
 
-    <p class="lede">Growth marketer specialising in performance marketing, conversion-focused websites and AI automation. <span>Currently scaling paid social for a 16-venue UK hospitality group.</span></p>
+    <p class="lede">Growth marketer who builds. I run paid social, tracking and conversion for a 16-venue UK hospitality group, and I was the first marketing hire at a B2B AI startup. <span>I use AI to ship the tools a small team usually can’t: dashboards, booking flows and automations.</span></p>
 
     <div class="ctas">
       <a class="btn btn-primary" href="#work">See my work <span aria-hidden="true">↓</span></a>
@@ -377,6 +390,46 @@ footer{padding-block:28px;color:var(--dust);font-size:13px;display:flex;justify-
         </svg>
         <p class="note">Redrawn from GA4. Weekly points approximated from the daily export.</p>
       </figure>
+    </div>
+  </section>
+
+  <section class="section" id="builds" aria-labelledby="builds-title" style="border-top:1px solid var(--line)">
+    <span class="eyebrow">AI builds · Things I’ve shipped</span>
+    <h2 id="builds-title">I don’t just run campaigns. <em>I build the system.</em></h2>
+    <p class="lede" style="margin-top:22px">On a three-person team there’s no developer to wait for. These are tools I built myself, with AI as my co-pilot, to fix real bottlenecks in bookings, reporting and creative.</p>
+
+    <div class="builds">
+      <article class="build wide">
+        <span class="eyebrow">Ops dashboard · in pilot</span>
+        <h3>Venue dashboards that bar managers read in 15 seconds</h3>
+        <p>A web app that pulls bookings, ticket sales, staffing, sales and social data into one place, so managers stop digging through five systems and head office sees every venue at a glance. Phone-first views for managers, a live feed on the office TV that celebrates big bookings, and drill-downs to compare venues and dates against last year.</p>
+        <div class="stack"><span>Vercel</span><span>Tonic API</span><span>Mapal</span><span>Meta API</span><span>Nory</span></div>
+      </article>
+      <article class="build">
+        <span class="eyebrow">Conversion · live</span>
+        <h3>Custom booking journey on Wix</h3>
+        <p>Replaced a clunky embedded widget with a one-page, step-by-step checkout (date, tickets, extras, summary) that sells food and drink add-ons alongside tickets and passes every sale to tracking.</p>
+        <span class="out">More bookings, ~15% fewer customer complaints</span>
+        <div class="stack"><span>Wix Velo</span><span>Tonic / DesignMyNight API</span><span>GA4</span><span>Meta CAPI</span></div>
+      </article>
+      <article class="build">
+        <span class="eyebrow">Automation · live</span>
+        <h3>WhatsApp booking assistant</h3>
+        <p>An AI assistant that answers enquiries on WhatsApp and takes bookings and payments without anyone on the team picking up the phone.</p>
+        <div class="stack"><span>ManyChat</span><span>Chatbase</span><span>WhatsApp</span></div>
+      </article>
+      <article class="build">
+        <span class="eyebrow">Search · live</span>
+        <h3>Showing up in Google and in AI answers</h3>
+        <p>On-page, off-page, schema and crawlability fixes that got venues onto the first page for city searches, plus optimisation so they show up in ChatGPT and Perplexity answers.</p>
+        <div class="stack"><span>Semrush</span><span>Schema</span><span>AEO / GEO</span></div>
+      </article>
+      <article class="build">
+        <span class="eyebrow">Creative · in use</span>
+        <h3>Code-to-video motion graphics</h3>
+        <p>An AI video pipeline that turns HTML and animation code into motion-graphics videos, so I can make ad creative fast without waiting on a designer.</p>
+        <div class="stack"><span>HyperFrames</span><span>GSAP</span><span>AI</span></div>
+      </article>
     </div>
   </section>
 
